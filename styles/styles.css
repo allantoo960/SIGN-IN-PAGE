@@ -1,0 +1,18 @@
+body{
+    background-image: url('https://imgs.search.brave.com/Ua4_97YKWc53be4lckDzDju1CVGEEvPwoIv_czPvOMM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvZmFt/aWx5LWd1eS1mYW1p/bHktaW4td2hpdGUt/c2tveXl3bmtjN3gy/Njd3ZS5qcGc');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0; 
+}
+.container{
+    max-width: 185px;
+    margin-left: 500px;
+    padding: 29px;
+    font-family: 'Courier New', Courier, monospace;
+    color: rgb(130, 116, 206);
+    background-color: rgba(214, 225, 233, 0.8);
+    margin-top: 100px;
+
+}
